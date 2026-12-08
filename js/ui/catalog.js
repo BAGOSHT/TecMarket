@@ -255,11 +255,11 @@ window.TecMarket.Catalog = (function () {
                         <span class="font-bold text-electricBlue whitespace-nowrap">$${product.price}</span>
                     </div>
                     <p class="text-xs text-slate-500 line-clamp-2 mb-3">${product.description}</p>
-                    <div class="flex items-center gap-1 text-sm text-slate-500 mb-3">
-                        <i class="ph-fill ph-star text-yellow-400"></i>
+                    <div class="flex items-center gap-1 text-sm text-slate-500 mb-3 min-w-0">
+                        <i class="ph-fill ph-star text-yellow-400 flex-shrink-0"></i>
                         <span class="font-medium text-darkBlue">${product.rating}</span>
                         <span class="mx-1">•</span>
-                        <span>${product.seller}</span>
+                        <span class="truncate">${product.seller}</span>
                     </div>
                     <div class="mt-auto pt-3 border-t border-gray-50 flex items-center justify-between">
                         ${verifiedHtml}

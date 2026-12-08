@@ -39,39 +39,42 @@
                 </div>
 
                 <!-- Desktop Menu -->
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="#inicio" class="text-sm font-medium text-slate-600 hover:text-electricBlue transition-colors">Inicio</a>
-                    <a href="#explorar" class="text-sm font-medium text-slate-600 hover:text-electricBlue transition-colors">Explorar</a>
-                    <a href="#como-funciona" class="text-sm font-medium text-slate-600 hover:text-electricBlue transition-colors">Cómo funciona</a>
-                    <a href="#vender" class="text-sm font-medium text-slate-600 hover:text-electricBlue transition-colors">Vender</a>
-                    <a href="#seguridad" class="text-sm font-medium text-slate-600 hover:text-electricBlue transition-colors">Seguridad</a>
+                <div class="hidden md:flex items-center space-x-6 lg:space-x-8">
+                    <a href="#inicio" class="text-sm font-medium text-slate-600 hover:text-electricBlue transition-colors whitespace-nowrap">Inicio</a>
+                    <a href="#explorar" class="text-sm font-medium text-slate-600 hover:text-electricBlue transition-colors whitespace-nowrap">Explorar</a>
+                    <a href="#como-funciona" class="text-sm font-medium text-slate-600 hover:text-electricBlue transition-colors whitespace-nowrap">Cómo funciona</a>
+                    <a href="#vender" class="text-sm font-medium text-slate-600 hover:text-electricBlue transition-colors whitespace-nowrap">Vender</a>
+                    <a href="#seguridad" class="text-sm font-medium text-slate-600 hover:text-electricBlue transition-colors whitespace-nowrap">Seguridad</a>
                 </div>
 
-                <!-- Desktop Buttons -->
-                <div id="nav-guest-actions" class="hidden md:flex items-center space-x-4">
-                    <button data-open-modal="loginModal" class="text-sm font-semibold text-darkBlue hover:text-electricBlue transition-colors">Iniciar sesión</button>
-                    <button data-open-modal="registerModal" class="bg-electricBlue hover:bg-blue-700 text-white text-sm font-semibold py-2.5 px-6 rounded-full shadow-md shadow-electricBlue/20 transition-all duration-300 hover:-translate-y-0.5">
-                        Crear cuenta
-                    </button>
-                </div>
+                <!-- Desktop Actions Wrapper -->
+                <div class="hidden md:flex items-center">
+                    <!-- Desktop Buttons (Guest) -->
+                    <div id="nav-guest-actions" class="flex items-center space-x-4">
+                        <button data-open-modal="loginModal" class="text-sm font-semibold text-darkBlue hover:text-electricBlue transition-colors whitespace-nowrap">Iniciar sesión</button>
+                        <button data-open-modal="registerModal" class="bg-electricBlue hover:bg-blue-700 text-white text-sm font-semibold py-2.5 px-6 rounded-full shadow-md shadow-electricBlue/20 transition-all duration-300 hover:-translate-y-0.5 whitespace-nowrap">
+                            Crear cuenta
+                        </button>
+                    </div>
 
-                <!-- Desktop Authenticated Actions -->
-                <div id="nav-user-actions" class="hidden md:flex items-center space-x-3">
-                    <span class="text-sm font-medium text-slate-600">Hola, <strong data-user-name class="text-darkBlue"></strong></span>
-                    <button data-open-modal="publishModal" class="bg-electricBlue hover:bg-blue-700 text-white text-sm font-semibold py-2 px-4 rounded-full transition-colors">
-                        Publicar
-                    </button>
-                    <button data-open-modal="ordersModal" class="relative text-sm font-semibold text-darkBlue hover:text-electricBlue px-3 py-2 rounded-full border border-gray-200 transition-colors">
-                        Mis Pedidos
-                        <span data-orders-count class="hidden ml-1 bg-amber-500 text-white text-xs font-bold px-1.5 py-0.5 rounded-full">0</span>
-                    </button>
-                    <button data-open-modal="cartModal" class="relative text-darkBlue hover:text-electricBlue p-2 rounded-full border border-gray-200 transition-colors" aria-label="Ver carrito">
-                        <i class="ph ph-shopping-cart-simple text-xl"></i>
-                        <span data-cart-count class="hidden absolute -top-1 -right-1 bg-electricBlue text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
-                    </button>
-                    <button data-logout class="text-sm font-medium text-slate-500 hover:text-red-600 transition-colors px-2">
-                        Salir
-                    </button>
+                    <!-- Desktop Authenticated Actions -->
+                    <div id="nav-user-actions" class="hidden flex items-center space-x-3">
+                        <span class="text-sm font-medium text-slate-600 whitespace-nowrap">Hola, <strong data-user-name class="text-darkBlue"></strong></span>
+                        <button data-open-modal="publishModal" class="bg-electricBlue hover:bg-blue-700 text-white text-sm font-semibold py-2 px-4 rounded-full transition-colors whitespace-nowrap">
+                            Publicar
+                        </button>
+                        <button data-open-modal="ordersModal" class="relative text-sm font-semibold text-darkBlue hover:text-electricBlue px-3 py-2 rounded-full border border-gray-200 transition-colors whitespace-nowrap">
+                            Mis Pedidos
+                            <span data-orders-count class="hidden ml-1 bg-amber-500 text-white text-xs font-bold px-1.5 py-0.5 rounded-full">0</span>
+                        </button>
+                        <button data-open-modal="cartModal" class="relative text-darkBlue hover:text-electricBlue p-2 rounded-full border border-gray-200 transition-colors" aria-label="Ver carrito">
+                            <i class="ph ph-shopping-cart-simple text-xl"></i>
+                            <span data-cart-count class="hidden absolute -top-1 -right-1 bg-electricBlue text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                        </button>
+                        <button data-logout class="text-sm font-medium text-slate-500 hover:text-red-600 transition-colors px-2 whitespace-nowrap">
+                            Salir
+                        </button>
+                    </div>
                 </div>
 
                 <!-- Mobile menu button -->
@@ -156,8 +159,8 @@
                     
                     <!-- Floating Product Card 1 -->
                     <div class="absolute top-10 left-10 w-64 bg-white rounded-2xl shadow-xl p-4 animate-float border border-gray-100 rotate-[-2deg] z-20">
-                        <div class="w-full h-32 bg-gray-100 rounded-xl mb-3 overflow-hidden">
-                            <img src="https://placehold.co/400x300/F3F6FA/2563EB?text=🎧" class="w-full h-full object-cover" alt="Product">
+                        <div class="w-full h-32 bg-gradient-to-br from-blue-50 to-indigo-100 rounded-xl mb-3 flex items-center justify-center text-electricBlue">
+                            <i class="ph-duotone ph-headphones text-6xl"></i>
                         </div>
                         <div class="flex justify-between items-start mb-1">
                             <h3 class="font-semibold text-darkBlue text-sm">Audífonos Bluetooth</h3>
@@ -174,8 +177,8 @@
 
                     <!-- Floating Product Card 2 -->
                     <div class="absolute bottom-10 right-10 w-56 bg-white rounded-2xl shadow-xl p-4 animate-float-delayed border border-gray-100 rotate-[3deg] z-10">
-                        <div class="w-full h-28 bg-gray-100 rounded-xl mb-3 overflow-hidden">
-                            <img src="https://placehold.co/400x300/F3F6FA/16A36A?text=🍪" class="w-full h-full object-cover" alt="Product">
+                        <div class="w-full h-28 bg-gradient-to-br from-emerald-50 to-teal-100 rounded-xl mb-3 flex items-center justify-center text-accentGreen">
+                            <i class="ph-duotone ph-cookie text-5xl"></i>
                         </div>
                         <div class="flex justify-between items-start mb-1">
                             <h3 class="font-semibold text-darkBlue text-sm">Brownies Caseros</h3>
@@ -663,19 +666,19 @@
         </div>
 
         <!-- Publish Product Modal -->
-        <div id="publishModal" class="modal-content bg-white rounded-3xl w-full max-w-lg mx-4 p-8 relative transform scale-95 transition-transform duration-300 hidden max-h-[90vh] overflow-y-auto">
+        <div id="publishModal" class="modal-content bg-white rounded-3xl w-full max-w-lg mx-4 p-6 sm:p-7 relative transform scale-95 transition-transform duration-300 hidden max-h-[90vh] overflow-y-auto">
             <button data-close-modals class="absolute top-4 right-4 text-gray-400 hover:text-darkBlue"><i class="ph ph-x text-2xl"></i></button>
             
-            <div class="mb-6 border-b border-gray-100 pb-4">
+            <div class="mb-4 border-b border-gray-100 pb-3">
                 <h3 class="font-display text-2xl font-bold text-darkBlue">Publicar Producto</h3>
                 <p class="text-sm text-slate-500 mt-1">Completa los datos para vender en TecMarket</p>
             </div>
             
-            <form id="publishForm" class="space-y-4">
+            <form id="publishForm" class="space-y-3">
                 <p id="publishError" class="hidden text-sm text-red-600 bg-red-50 border border-red-200 rounded-xl px-4 py-2.5"></p>
                 
                 <!-- Subida real de imagen -->
-                <label for="productImageInput" class="w-full h-36 border-2 border-dashed border-gray-300 rounded-xl flex flex-col items-center justify-center text-slate-400 cursor-pointer hover:bg-gray-50 hover:border-electricBlue transition-colors overflow-hidden relative">
+                <label for="productImageInput" class="w-full h-28 border-2 border-dashed border-gray-300 rounded-xl flex flex-col items-center justify-center text-slate-400 cursor-pointer hover:bg-gray-50 hover:border-electricBlue transition-colors overflow-hidden relative">
                     <div id="publishImagePlaceholder" class="flex flex-col items-center justify-center">
                         <i class="ph ph-image text-3xl mb-1"></i>
                         <span class="text-sm font-medium">Sube una foto de tu producto (PNG/JPG)</span>
@@ -686,20 +689,20 @@
 
                 <div>
                     <label class="block text-sm font-medium text-slate-700 mb-1">Título del producto</label>
-                    <input type="text" name="title" required placeholder="Ej. Audífonos, Apuntes, etc." class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-electricBlue">
+                    <input type="text" name="title" required placeholder="Ej. Audífonos, Apuntes, etc." class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-electricBlue">
                 </div>
                 
                 <div class="grid grid-cols-2 gap-4">
                     <div>
                         <label class="block text-sm font-medium text-slate-700 mb-1">Precio (MXN)</label>
                         <div class="relative">
-                            <span class="absolute left-3 top-3 text-slate-400">$</span>
-                            <input type="number" name="price" required min="1" step="0.01" placeholder="0.00" class="w-full pl-8 pr-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-electricBlue">
+                            <span class="absolute left-3 top-2.5 text-slate-400">$</span>
+                            <input type="number" name="price" required min="1" step="0.01" placeholder="0.00" class="w-full pl-8 pr-4 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-electricBlue">
                         </div>
                     </div>
                     <div>
                         <label class="block text-sm font-medium text-slate-700 mb-1">Categoría</label>
-                        <select name="category" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-electricBlue bg-white">
+                        <select name="category" required class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-electricBlue bg-white">
                             <option value="">Selecciona...</option>
                             <option value="comida">Comida y Snacks</option>
                             <option value="tecnologia">Tecnología</option>
@@ -713,15 +716,15 @@
 
                 <div>
                     <label class="block text-sm font-medium text-slate-700 mb-1">Descripción</label>
-                    <textarea name="description" required rows="3" placeholder="Detalles de tu producto, estado, horarios de entrega..." class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-electricBlue resize-none"></textarea>
+                    <textarea name="description" required rows="2" placeholder="Detalles de tu producto, estado, horarios de entrega..." class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-electricBlue resize-none"></textarea>
                 </div>
 
-                <div class="bg-blue-50 p-4 rounded-xl flex items-start gap-3 mt-2">
+                <div class="bg-blue-50 p-3 rounded-xl flex items-start gap-3">
                     <i class="ph ph-info text-electricBlue text-xl flex-shrink-0"></i>
                     <p class="text-xs text-slate-600">Al publicar aceptas nuestra política de <strong class="text-darkBlue">comisión del 10% únicamente al concretar la venta</strong> dentro de la plataforma.</p>
                 </div>
 
-                <div class="flex justify-end gap-3 pt-4 border-t border-gray-100">
+                <div class="flex justify-end gap-3 pt-3 border-t border-gray-100">
                     <button type="button" data-close-modals class="px-6 py-2.5 rounded-xl font-semibold text-slate-600 hover:bg-gray-100 transition-colors">Cancelar</button>
                     <button type="submit" class="px-6 py-2.5 rounded-xl font-bold text-white bg-electricBlue hover:bg-blue-700 shadow-md transition-colors">Publicar Producto</button>
                 </div>
