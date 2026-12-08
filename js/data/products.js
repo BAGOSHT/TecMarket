@@ -1,0 +1,96 @@
+/**
+ * Datos de demostración de productos y catálogo de categorías
+ */
+window.TecMarket = window.TecMarket || {};
+
+window.TecMarket.CATEGORY_NAMES = {
+    comida: 'Comida y Snacks',
+    tecnologia: 'Tecnología',
+    estudio: 'Material Estudio',
+    ropa: 'Ropa y Accesorios',
+    manualidades: 'Manualidades',
+    servicios: 'Servicios',
+};
+
+window.TecMarket.DEMO_PRODUCTS = [
+    {
+        id: 1,
+        name: 'Brownies Caseros (Caja x4)',
+        price: 60,
+        cat: 'comida',
+        rating: 4.9,
+        img: 'https://placehold.co/400x300/F3F6FA/101B35?text=Brownies',
+        seller: 'Ana M.',
+        verified: true,
+    },
+    {
+        id: 2,
+        name: 'Audífonos Bluetooth In-ear',
+        price: 180,
+        cat: 'tecnologia',
+        rating: 4.5,
+        img: 'https://placehold.co/400x300/F3F6FA/2563EB?text=Audifonos',
+        seller: 'Carlos R.',
+        verified: true,
+    },
+    {
+        id: 3,
+        name: 'Calculadora Científica Casio',
+        price: 250,
+        cat: 'estudio',
+        rating: 4.8,
+        img: 'https://placehold.co/400x300/F3F6FA/16A36A?text=Calculadora',
+        seller: 'Diego P.',
+        verified: true,
+    },
+    {
+        id: 4,
+        name: 'Apuntes de Cálculo Vectorial',
+        price: 30,
+        cat: 'estudio',
+        rating: 5.0,
+        img: 'https://placehold.co/400x300/F3F6FA/F59E0B?text=Apuntes',
+        seller: 'Laura S.',
+        verified: false,
+    },
+    {
+        id: 5,
+        name: 'Pulsera Artesanal',
+        price: 45,
+        cat: 'manualidades',
+        rating: 4.7,
+        img: 'https://placehold.co/400x300/F3F6FA/8B5CF6?text=Pulsera',
+        seller: 'Sofía T.',
+        verified: true,
+    },
+    {
+        id: 6,
+        name: 'Sudadera ITSJR Original',
+        price: 350,
+        cat: 'ropa',
+        rating: 4.9,
+        img: 'https://placehold.co/400x300/F3F6FA/101B35?text=Sudadera',
+        seller: 'Comité Estudiantil',
+        verified: true,
+    },
+    {
+        id: 7,
+        name: 'Servicio de Formateo PC',
+        price: 150,
+        cat: 'servicios',
+        rating: 4.6,
+        img: 'https://placehold.co/400x300/F3F6FA/06B6D4?text=Servicio+PC',
+        seller: 'Miguel V.',
+        verified: true,
+    },
+    {
+        id: 8,
+        name: 'Sándwich de Pollo Especial',
+        price: 35,
+        cat: 'comida',
+        rating: 4.4,
+        img: 'https://placehold.co/400x300/F3F6FA/EF4444?text=Sandwich',
+        seller: 'Juan C.',
+        verified: false,
+    },
+];

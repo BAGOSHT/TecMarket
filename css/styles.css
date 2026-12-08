@@ -1,0 +1,32 @@
+/* ==========================================================================
+   TecMarket SJR - Estilos personalizados
+   Complemento a las utilidades de Tailwind CSS
+   ========================================================================== */
+
+.glass-nav {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.hero-gradient {
+    background: linear-gradient(135deg, #F3F6FA 0%, #FFFFFF 100%);
+}
+
+.cta-gradient {
+    background: linear-gradient(135deg, #101B35 0%, #1e3a8a 100%);
+}
+
+/* Bloquea el scroll del fondo cuando hay un modal activo */
+.modal-active {
+    overflow: hidden;
+}

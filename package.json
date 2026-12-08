@@ -1,0 +1,19 @@
+{
+  "name": "tecmarket",
+  "version": "1.0.0",
+  "description": "Marketplace universitario diseñado para la comunidad estudiantil del **Tecnológico Nacional de México — Campus San Juan del Río (ITSJR)**.",
+  "main": "playwright.config.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
